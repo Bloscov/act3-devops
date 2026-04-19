@@ -1,0 +1,17 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.9
+    commands:
+      - echo "Instalando dependencias necesarias..."
+      - pip install pytest
+  build:
+    commands:
+      - echo "Iniciando las pruebas unitarias..."
+      - pytest tests/
+  post_build:
+    commands:
+      - echo "Proceso completado el `date`"
+      - echo "¡Construcción finalizada con éxito!"
